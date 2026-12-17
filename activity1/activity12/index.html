@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090D1A">
+    <title>Activity 12 | API Integration</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="page-heading">
+            <span class="eyebrow">ACTIVITY 12 / API INTEGRATION</span>
+            <h1>User <span>Directory</span></h1>
+            <p>Load user profiles from the JSONPlaceholder API.</p>
+        </header>
+
+        <section class="directory">
+            <div class="directory-heading">
+                <div>
+                    <h2>API Users</h2>
+                    <p>Names, email addresses, and cities retrieved from the API.</p>
+                </div>
+                <button id="loadBtn" type="button">LOAD USERS</button>
+            </div>
+            <div id="userList" class="user-grid" aria-live="polite" aria-busy="false">
+                <p class="status-message">Select “Load Users” to retrieve the directory.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

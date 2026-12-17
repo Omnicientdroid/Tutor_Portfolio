@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <title>Activity 13 | Leaflet Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container page-content">
+        <section class="page-heading reveal">
+            <span class="eyebrow">13 / INTERACTIVE MAP</span>
+            <h1>ACTIVITY <span class="outline-text">13</span></h1>
+            <p>Search and explore pinned locations using Leaflet.js.</p>
+        </section>
+
+        <section class="section-card reveal">
+            <div class="section-heading">
+                <span class="eyebrow">INTERACTIVE LOCATION</span>
+                <h2>Explore the Map.</h2>
+                <p class="muted">Search and explore the locations marked on my map.</p>
+            </div>
+
+            <div class="map-tools">
+                <div class="search-container">
+                    <input type="text" id="locationSearch" placeholder="Search pinned locations..." autocomplete="off">
+                    <button id="clearSearch" type="button">CLEAR</button>
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+
+                <div class="dropdown-container">
+                    <label for="locationDropdown">SELECT A PINNED LOCATION</label>
+                    <select id="locationDropdown">
+                        <option value="">-- Choose Location --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="mymap" class="map-container"></div>
+
+            <div class="map-controls">
+                <button id="zoomOutBtn" type="button">ZOOM OUT</button>
+                <button id="showAllBtn" type="button">SHOW ALL LOCATIONS</button>
+            </div>
+
+            <p class="map-note">POWERED BY LEAFLET.JS AND OPENSTREETMAP</p>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

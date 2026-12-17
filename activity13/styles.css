@@ -1,0 +1,275 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --border: #242424;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #f5f5f5;
+    background: #090909;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-content {
+    padding: 80px 0;
+}
+
+.page-heading {
+    margin-bottom: 40px;
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: #aaa;
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    margin: 0 0 10px;
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    line-height: 0.95;
+    letter-spacing: 3px;
+}
+
+.outline-text {
+    color: #090909;
+    -webkit-text-stroke: 1px white;
+}
+
+.page-heading p {
+    color: #aaa;
+}
+
+.section-card {
+    padding: 35px;
+    border: 1px solid var(--border);
+    background: #111;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin: 8px 0 12px;
+    font-size: 2rem;
+}
+
+.muted {
+    color: #aaa;
+}
+
+.map-tools {
+    margin-bottom: 20px;
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#locationSearch {
+    width: 100%;
+    min-width: 0;
+    padding: 14px;
+    background: #151515;
+    color: white;
+    border: 1px solid #444;
+    outline: none;
+}
+
+#locationSearch:focus {
+    border-color: white;
+}
+
+#locationSearch::placeholder {
+    color: #777;
+}
+
+#clearSearch,
+.map-controls button {
+    background: white;
+    color: black;
+    border: 1px solid white;
+    cursor: pointer;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+#clearSearch {
+    padding: 0 22px;
+}
+
+#clearSearch:hover,
+.map-controls button:hover {
+    background: transparent;
+    color: white;
+}
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 85px;
+    z-index: 500;
+    background: #181818;
+    border: 1px solid #555;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.search-result-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    color: #ddd;
+}
+
+.search-result-item:hover {
+    background: #303030;
+}
+
+.no-results {
+    padding: 12px;
+    color: #999;
+}
+
+.dropdown-container {
+    margin-bottom: 20px;
+}
+
+.dropdown-container label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: #aaa;
+}
+
+#locationDropdown {
+    width: 100%;
+    padding: 14px;
+    background: #151515;
+    color: white;
+    border: 1px solid #444;
+    outline: none;
+}
+
+.map-container {
+    width: 100%;
+    height: 500px;
+    min-height: 400px;
+    background: #1e1e1e;
+    border: 1px solid #383838;
+}
+
+.map-controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.map-controls button {
+    padding: 13px 20px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+.map-note {
+    color: #777;
+    text-align: right;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    margin-top: 18px;
+}
+
+.nbsc-marker,
+.jollibee-marker,
+.church-marker,
+.house-marker,
+.highSchool-marker,
+.friend2-marker,
+.municipal-marker,
+.friend-marker,
+.friend3-marker,
+.friend4-marker {
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.nbsc-marker { background: #16a34a; }
+.jollibee-marker { background: #dc2626; }
+.church-marker { background: #2563eb; }
+.house-marker { background: #00eeff; }
+.highSchool-marker { background: #ff00c8; }
+.friend2-marker { background: #ff8800; }
+.municipal-marker { background: #171324; }
+.friend-marker { background: #6e05a3; }
+.friend3-marker { background: #ef4444; }
+.friend4-marker { background: #eab308; }
+
+.leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.popup-title {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .page-content {
+        padding: 35px 0;
+    }
+
+    .section-card {
+        padding: 14px;
+    }
+
+    .search-container {
+        flex-wrap: wrap;
+    }
+
+    #locationSearch {
+        flex: 1 1 100%;
+    }
+
+    #clearSearch {
+        min-height: 42px;
+    }
+
+    .search-results {
+        top: 52px;
+        right: 0;
+    }
+
+    .map-container {
+        height: 400px;
+    }
+}

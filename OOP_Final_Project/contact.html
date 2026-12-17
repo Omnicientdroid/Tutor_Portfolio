@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090D1A">
+
+    <title>Contact | My Portfolio</title>
+
+    <!-- Portfolio CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body class="denia-theme wide-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <button class="theme-toggle" id="themeToggle" type="button" role="switch"
+                aria-label="Breakdown mode" aria-checked="false">
+                <span class="mode-state" aria-hidden="true">NORMAL</span>
+                <span class="mode-track" aria-hidden="true"><span class="mode-thumb"></span></span>
+            </button>
+
+            <a class="brand" href="index.html">
+                <span class="brand-symbol">M.</span> PORTFOLIO
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="home.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container page-content">
+
+        <!-- PAGE HEADING -->
+        <section class="page-heading reveal">
+
+            <span class="eyebrow">03 / GET IN TOUCH</span>
+
+            <h1>
+                CONTACT <span class="outline-text">ME.</span>
+            </h1>
+
+            <p>Information about me and my location.</p>
+
+        </section>
+
+
+        <!-- CONTACT DETAILS -->
+        <section class="section-card reveal">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">CONTACT DETAILS</span>
+
+                <h2>Let's connect.</h2>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <!-- EMAIL -->
+                <div class="contact-item">
+
+                    <span class="contact-icon">@</span>
+
+                    <div>
+                        <span class="muted">EMAIL ADDRESS</span>
+                        <p>omniceint952@gmail.com</p>
+                    </div>
+
+                </div>
+
+
+                <!-- GITHUB -->
+                <div class="contact-item">
+
+                    <span class="contact-icon">GH</span>
+
+                    <div>
+                        <span class="muted">GITHUB</span>
+
+                        <p>
+                            <a
+                                href="https://github.com/Omnicientdroid"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                github.com/Omnicientdroid ↗
+
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- LOCATION -->
+                <div class="contact-item">
+
+                    <span class="contact-icon">LOC</span>
+
+                    <div>
+                        <span class="muted">LOCATION</span>
+                        <p>Manolo Fortich, Bukidnon, Philippines</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERACTIVE MAP -->
+        <section class="section-card reveal">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">INTERACTIVE LOCATION</span>
+
+                <h2>Explore the Map.</h2>
+
+                <p class="muted">
+                    Search and explore the locations marked on my map.
+                </p>
+
+            </div>
+
+
+            <div class="map-tools">
+                <div class="search-container">
+                    <input type="text" id="locationSearch" placeholder="Search pinned locations..." autocomplete="off">
+                    <button id="clearSearch" type="button">CLEAR</button>
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+                <div class="dropdown-container">
+                    <label for="locationDropdown">SELECT A PINNED LOCATION</label>
+                    <select id="locationDropdown">
+                        <option value="">-- Choose Location --</option>
+                    </select>
+                </div>
+            </div>
+            <div id="mymap" class="map-container"></div>
+            <div class="map-controls">
+                <button id="zoomOutBtn" type="button">ZOOM OUT</button>
+                <button id="showAllBtn" type="button">SHOW ALL LOCATIONS</button>
+            </div>
+            <p class="map-note">POWERED BY LEAFLET.JS AND OPENSTREETMAP</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span class="current-year"></span> MY PORTFOLIO
+        </p>
+
+        <p>
+            THANK YOU FOR VISITING.
+        </p>
+
+    </footer>
+
+</body>
+</html>
